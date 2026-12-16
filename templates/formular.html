@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang=""de">
+<head>
+    <meta charset="UTF-8">
+    <meta name=""viewport" content=""width=device-width, inital-scale="1">
+    <title>Berufsabschluss-Kompass Rhein-Neckar</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Berufsabschluss-Kompass Rhein-Neckar</h1>
+        <p>In 3 Schritten zu Ihrem Weg zum Berufsabschluss</p>
+    </header>
+    
+    
+    <main>
+        <p class="hinweis">Unverbindliche Orientierung - kein offizielles Angebot der IHK</p>
+
+        <form action="/ergebnis" method="post">
+
+            <section class=" schritt">
+                <h2><span class="nummer">1</span> Zu Ihrer Person</h2>
+
+                <label for="alter">Wie alt sind Sie?</label>
+                <input type="number" id="alter" name="alter" min="16" max="99" required>
+
+                <p class="frage">Wohnen Sie in Deutschland?</p>
+                <label class="option"><input type="radio" name="wohnsitz" value="ja" required> Ja</label>
+                <label class="option"><input type="radio" name="wohnsitz" value="nein" required> Nein</label>
+
+                <p class="frage">Wohnen oder arbeiten Sie in der Region Rhein-Neckar?</p>
+                <label class="option"><input type="radio" name="region" value="ja" required> Ja</label>
+                <label class="option"><input type="radio" name="wohnsitz" value="nein" required> Nein</label>
+            </section>
+
+            <section class="schritt">
+                <h2><span class="nummer">2</span> Ihr Beruf und Ihre Abschlüsse</h2>
+
+                <label for="beruf">In welchem Beruf möchten Sie einen Abschluss?</label>
+                <input type="text" id="beruf" name="beruf" placeholder="z. B. Fachinformatiker" required>
+
+                <p class="fragen">Haben Sie einen ausländischen Berufsabschluss?</p>
+                <label class="option"><input type="radio" name="abschluss_ausland" value="ja" required> Ja</label>
+                <label class="option"><input type="radio" name="abschluss_ausland" value="nein" required> Nein</label>
+
+                <p class="fragen">Haben Sie in diesem Beruf schon einen deutschen Abschluss?</p>
+                <label class="option"><input type="radio" name="abschluss_de" value="ja" required> Ja</label>
+                <label class="option"><input type="radio" name="abschluss_de" value="nein" required> Nein</label>
+            </section>
+
+            <section class="schritt">
+                <h2><span class="nummer">3</span> Ihre Berufserfahrung</h2>
+
+                <label for="dauer">Wie lange dauert die Ausbildung in diesem Beruf?</label>
+                <select id="dauer" name="dauer" required>
+                    <option value="2">2 Jahre</option>
+                    <option value="3" selected>3 Jahre</option> 
+                    <option value="3.5">3,5 Jahre</option>
+                </select>
+
+                <label for="erfahrung">Wie viele Jahre Berufserfahrung haben Sie in diesem Beruf</label>
+                <input type="number" id="erfahrung" name="erfahrung" min="0" max="50" step="0.5" required>
+            </section>
+
+            <button type="submit">Ergebnis anzeigen</button>
+        </form>    
+    </main>
+
+    <footer>
+        <p>Ein Projekt von Sercan Simsek</p>
+    </footer>
+</body>
+</html>
+

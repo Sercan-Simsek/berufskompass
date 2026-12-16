@@ -4,7 +4,7 @@ TITEL = {
     "Anerkennung": "Anerkennung Ihres ausländischen Abschlusses (IHK FOSA)",
     "Weiterbildung": "Weiterbildung, z. B. Fachwirt oder Meister",
     "Externenprüfung": "Externenprüfung (Abschlussprüfung ohne Ausbildung)",
-    "Validierungsverfahren": "Validierungsfahren (Feststellungsverfahren)",
+    "Validierungsverfahren": "Validierungsverfahren (Feststellungsverfahren)",
     "Ausbildung": "Ausbildung (duale Berufsausbildung)",
 }
 
@@ -18,11 +18,11 @@ KONTAKTE = {
 
 UNTERLAGEN = {
     "Anerkennung": ["Abschlusszeugnis aus dem Ausland (Kopie)", "Übersetzung durch vereidigte Übersetzer",
-                    "Tabellarischer Lebenslauf", "Nachweise über Beruferfahrung", "Identitätsnachweis (Pass)"],
+                    "Tabellarischer Lebenslauf", "Nachweise über Berufserfahrung", "Identitätsnachweis (Pass)"],
     "Validierungsverfahren": ["Lebenslauf mit Angaben zur Berufserfahrung", "Arbeitszeugnisse oder Arbeitsbescheinigungen",
                               "Nachweise über Weiterbildungen", "Identitätsnachweis (Pass)",
                               "Nachweis über den Wohnsitz in Deutschland"],
-    "Externenprüfung": ["Lebenslauf", "Nachweise über Beruserfahrung", "Identitätsnachweis (Pass)"],
+    "Externenprüfung": ["Lebenslauf", "Nachweise über Berufserfahrung", "Identitätsnachweis (Pass)"],
     "Ausbildung": ["Bewerbungsschreiben", "Lebenslauf", "Schulzeugnisse"],
     "Weiterbildung": ["Abschlusszeugnis der Berufsausbildung", "Nachweise über Berufspraxis"],                                        
 }

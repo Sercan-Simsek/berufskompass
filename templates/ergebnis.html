@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1">
+    <title> Ihr Ergebnis - Berufsabschluss-Kompass</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Berufsabschluss-Kompass Rhein-Neckar</h1>
+        <p>Ihr Ergebnis für: <strong>{{ beruf }}</strong></p>
+    </header>
+
+    <main>
+        <p class="hinweis">Unverbindliche Orientierung - kein offizielles Angebot der IHK</p>
+
+        <p class="info">
+            Für Externenprüfung und Validierung brauchen Sie mindestens <strong>{{ benoetigt }} Jahre</strong>
+            Berufserfahrung. Sie haben <strong>{{ erfahrung }} Jahre</strong> angegeben.
+        </p>
+
+        {% for weg in wege %}
+        <section class="schritt">
+            <h2>√ {{ titel[weg] }}</h2>
+            <p><a class="link" href="{{ kontakte[weg] }}" target="_blank">Zur Informationsseite →</a></p>
+            <p class="frage">Diese Unterlagen sollten Sie vorbereiten:</p>
+            {% for unterlage in unterlagen[weg] %}
+            <label class="option"><input type="checkbox"> {{ unterlage }}</label>
+            {% endfor %}
+        </section>
+        {% endfor %}
+
+        {% if region == "nein" %}
+        <p class="info">
+            Sie sind nicht in der Region Rhein-Neckar? Ihre zuständige IHK finden Sie auf
+            <a href="https://www.ihk.de" target="_blank">www.ihk.de</a>
+        </p>
+        {% endif %}
+
+        <a class="button" href="/">← Neu starten</a>
+    </main>
+
+    <footer>
+        <p>Ein Projekt von Sercan Simsek</p>
+    </footer>
+</body>
+</html>

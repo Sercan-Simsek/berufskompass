@@ -395,7 +395,7 @@ Tests 1–5 sind **Unit-Tests**, Tests 6–11 sind **Integrationstests**. Tests 
 
 Besonders der zweite Fehler zeigt den Nutzen der Tests: Ohne den Integrationstest wäre die Webseite mit einem Fehler veröffentlicht worden, der jede Auswertung verhindert hätte.
 
-Der Usability-Fehler bei der Ausbildungsdauer fiel mir beim eigenen Test auf: Ich habe die Frage selbst zunächst so verstanden, als ginge es um meine eigene Ausbildung, und wollte die Option „0 Jahre“ ergänzen. Das wäre fachlich falsch gewesen, weil dann für jeden Beruf 0 Jahre Erfahrung ausreichen würden. Die richtige Lösung war eine klarere Frage mit Hilfetext und Beispiel.
+Beim Durchspielen aus Sicht eines Benutzers zeigte sich, dass die Frage nach der Ausbildungsdauer missverständlich sein kann: Sie lässt sich als Frage nach der eigenen Ausbildung lesen. Eine naheliegende Lösung wäre eine zusätzliche Option „0 Jahre“ gewesen. Diese habe ich geprüft und verworfen, weil dann für jeden Beruf 0 Jahre Erfahrung ausreichen würden und die Auswertung fachlich falsch wäre. Die richtige Lösung war eine klarere Frage mit Hilfetext und Beispiel.
 
 ---
 
@@ -482,7 +482,7 @@ Die Mehrzeit von etwa 3 Stunden entstand vor allem bei der Weboberfläche (CSS-F
 - **Fehlermeldungen genau lesen.** Python nennt Datei, Zeile und oft sogar die Lösung („Did you mean …?“).
 - **Logik von Darstellung trennen.** Die Funktion `auswerten()` musste für die Weboberfläche nicht geändert werden.
 - **Eingaben immer auf dem Server prüfen.** Browser-Prüfungen allein reichen nicht.
-- **Fragen aus Sicht der Benutzer formulieren.** Beim eigenen Test habe ich die Frage zur Ausbildungsdauer selbst falsch verstanden. Ein Hilfetext mit Beispiel löst das Problem besser als eine zusätzliche Antwortoption.
+- **Fragen aus Sicht der Benutzer formulieren.** Beim Testen aus Benutzersicht fiel auf, dass die Frage zur Ausbildungsdauer missverständlich war. Ein Hilfetext mit Beispiel löst das Problem besser als eine zusätzliche Antwortoption, die die Auswertung verfälschen würde.
 - **Sorgfalt bei Befehlen.** Ein Leerzeichen in `python3 -m venv . venv` hat falsche Ordner erzeugt.
 
 ### 8.3 Ausblick

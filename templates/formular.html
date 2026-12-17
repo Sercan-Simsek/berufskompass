@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang=""de">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name=""viewport" content=""width=device-width, inital-scale="1">
+    <meta name="viewport" content="width=device-width, inital-scale= 1">
     <title>Berufsabschluss-Kompass Rhein-Neckar</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
@@ -15,6 +15,9 @@
     
     <main>
         <p class="hinweis">Unverbindliche Orientierung - kein offizielles Angebot der IHK</p>
+        {% if fehler %}
+        <p class="fehler">{{ fehler }}</p>
+        {% endif %}
 
         <form action="/ergebnis" method="post">
 

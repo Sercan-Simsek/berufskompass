@@ -23,12 +23,12 @@ z. B. Anerkennung, Externenprüfung oder Validierungsverfahren.
 - Python 3, Flask, Jinja2
 - HTML, CSS
 - pytest (11 automatisierte Tests)
-- Git, Github, PythonAnywhere 
+- Git, GitHub, PythonAnywhere 
 
 ## Projektstruktur
 
 ```
-app.py.           Webanwendung (Routen, Eingabenprüfung)    
+app.py           Webanwendung (Routen, Eingabenprüfung)    
 logik.py          Geschäftslogik (Auswertung, Daten)
 kompass.py        Konsolenversion
 templates/        HTML-Vorlagen
@@ -46,7 +46,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Danach im Browser öffnen: https://127.0.0.1:5001
+Danach im Browser öffnen: http://127.0.0.1:5001
 
 ## Tests ausführen
 

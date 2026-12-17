@@ -52,6 +52,8 @@ main {
     background-color: #12355b;
     color: white;
     margin-right: 8px;
+    flex-shrink: 0;
+    font-size: 18px;
 }
 
 label {

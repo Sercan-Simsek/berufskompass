@@ -1,21 +1,63 @@
 # Berufsabschluss-Kompass Rhein-Neckar
 
-Eine Python-Anwendung, die Menschen eine erste Orientierung gibt,
-welcher Weg zum Berufsabschluss für sie in Frage kommt:
-Ausbildung, Externenprüfung, Validierungsverfahren, Anerkennung oder Weiterbildung.
+Eine kleine Webanwendung, die Menschen ohne deutschen Berufsabschluss zeigt,
+welche Wege zu einem anerkannten Abschluss für sie in Frage kommen - 
+z. B. Anerkennung, Externenprüfung oder Validierungsverfahren.
 
-**Hinweis:** Unverbindliche Orientierung – kein offizielles Angebot der IHK.
+**Live-Version:** https://sercansimsek.pythonanywhere.com
 
-## Funktionen (Version 1)
-- Fragen zu Alter, Wohnsitz, Abschluss und Berufserfahrung
-- Auswertung nach den Voraussetzungen (z. B. § 50b BBiG)
-- Weiterleitung zu den passenden Informationsseiten
+> Hinweis: Unverbindliche Orientierung - kein offizielles Angebot der IHK. 
+
+## Funktionen 
+
+- Fragebogen in drei Schritten 
+- Auswertung nach den gesetzlichen Voraussetzungen 
+  (z. B. 1,5-fache Ausbildungsdauer als Berufserfahrung, Mindestalter 25 für die Validierung)
+- Links zu den offiziellen Informationsseiten 
 - Checkliste der benötigten Unterlagen
-- Eingabevalidierung (falsche Eingaben werden abgefangen)
-- Datenschutz: Es werden keine personenbezogenen Daten gespeichert
+- Serverseitige Prüfung aller Eingaben mit verständlichen Fehlermeldungen 
+- Keine Speicherung von Eingaben 
 
-## Starten
-python3 kompass.py
+## Technologien
 
-## Autor
-Sercan Şimşek
+- Python 3, Flask, Jinja2
+- HTML, CSS
+- pytest (11 automatisierte Tests)
+- Git, Github, PythonAnywhere 
+
+## Projektstruktur
+
+'''
+app.py.           Webanwendung (Routen, Eingabenprüfung)    
+logik.py          Geschäftslogik (Auswertung, Daten)
+kompass.py        Konsolenversion
+templates/        HTML-Vorlagen
+static/style.css  Design
+test_app.py       Tests der Weboberfläche
+test_logik.py     Tests der Geschäftslogik
+'''
+
+## Lokal starten
+
+'''
+python3 -m venv .venv
+source .venv/bin/activate 
+pip install -r requirements.txt
+python app.py
+'''
+
+Danach im Browser öffnen: https://127.0.0.1:5001
+
+## Tests ausführen
+
+'''
+pytest 
+'''
+
+## Datenschutz
+
+Die Anwendung speichert keine Eingaben und setzt keine Cookies. 
+
+## Autor 
+
+Sercan Simsek - Projekt im Bereich Anwendungsentwicklung

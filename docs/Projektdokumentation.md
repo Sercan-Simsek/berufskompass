@@ -245,6 +245,7 @@ Ein Benutzer kann mehrere Wege gleichzeitig erhalten, zum Beispiel Anerkennung, 
 - **Ergebnisseite:** pro Weg eine Karte mit Titel, Link zur Informationsseite und Checkliste.
 - **Hinweisbox** (gelb) mit „Unverbindliche Orientierung – kein offizielles Angebot der IHK“ auf jeder Seite.
 - **Fehlerbox** (rot) für ungültige Eingaben.
+- **Hilfetext** unter der Frage zur Ausbildungsdauer, damit klar ist, dass die offizielle Dauer des Berufs gemeint ist und nicht die eigene Ausbildung.
 - Durch `<meta name="viewport">` und eine maximale Breite von 700 px ist die Seite auch auf Smartphones gut lesbar.
 
 ### 4.5 Datenschutzkonzept
@@ -389,9 +390,12 @@ Tests 1–5 sind **Unit-Tests**, Tests 6–11 sind **Integrationstests**. Tests 
 | `if antwort in ...` statt `for antwort in ...` | Absturz (500) bei **jedem** Absenden des Formulars | Integrationstest |
 | Zeile `css` am Anfang von `style.css` | Schriftart und Layout wurden nicht angewendet | Manueller Test im Browser |
 | `.gitignore` enthielt `*` | Git hätte alle Dateien ignoriert | Kontrolle in VS Code |
-| Tippfehler in Texten (z. B. „Beruferfahrung“) | Unprofessioneller Eindruck | Manueller Test |
+| Frage zur Ausbildungsdauer missverständlich (als eigene Ausbildung verstanden) | Benutzer könnten falsche Angaben machen | Manueller Test (Usability) |
+| Tippfehler in Texten (z. B. „Beruferfahrung“, „Detanschutz“) | Unprofessioneller Eindruck | Manueller Test |
 
 Besonders der zweite Fehler zeigt den Nutzen der Tests: Ohne den Integrationstest wäre die Webseite mit einem Fehler veröffentlicht worden, der jede Auswertung verhindert hätte.
+
+Der Usability-Fehler bei der Ausbildungsdauer fiel mir beim eigenen Test auf: Ich habe die Frage selbst zunächst so verstanden, als ginge es um meine eigene Ausbildung, und wollte die Option „0 Jahre“ ergänzen. Das wäre fachlich falsch gewesen, weil dann für jeden Beruf 0 Jahre Erfahrung ausreichen würden. Die richtige Lösung war eine klarere Frage mit Hilfetext und Beispiel.
 
 ---
 
@@ -410,6 +414,10 @@ Jeder Entwicklungsschritt wurde mit Git gesichert und auf GitHub veröffentlicht
 | Automatisierte Tests mit pytest hinzugefügt |
 | Serverseitige Eingabeprüfung und Fehlerseiten ergänzt |
 | Datenschutzhinweis ergänzt und README aktualisiert |
+| README korrigiert |
+| Tippfehler im Datenschutzhinweis korrigiert |
+| Hilfetext zur Ausbildungsdauer ergänzt |
+| Projektdokumentation hinzugefügt |
 
 Die Datei `.gitignore` verhindert, dass die virtuelle Umgebung (`.venv/`) und temporäre Dateien (`__pycache__/`) hochgeladen werden. Die benötigten Pakete stehen in `requirements.txt`.
 
@@ -474,6 +482,7 @@ Die Mehrzeit von etwa 3 Stunden entstand vor allem bei der Weboberfläche (CSS-F
 - **Fehlermeldungen genau lesen.** Python nennt Datei, Zeile und oft sogar die Lösung („Did you mean …?“).
 - **Logik von Darstellung trennen.** Die Funktion `auswerten()` musste für die Weboberfläche nicht geändert werden.
 - **Eingaben immer auf dem Server prüfen.** Browser-Prüfungen allein reichen nicht.
+- **Fragen aus Sicht der Benutzer formulieren.** Beim eigenen Test habe ich die Frage zur Ausbildungsdauer selbst falsch verstanden. Ein Hilfetext mit Beispiel löst das Problem besser als eine zusätzliche Antwortoption.
 - **Sorgfalt bei Befehlen.** Ein Leerzeichen in `python3 -m venv . venv` hat falsche Ordner erzeugt.
 
 ### 8.3 Ausblick
